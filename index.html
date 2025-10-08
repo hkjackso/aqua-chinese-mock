@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小學三年級下學期中文科模擬卷1</title>
+    <style>
+        body {
+            font-family: "標楷體", "微軟正黑體", sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #333;
+            padding-bottom: 10px;
+        }
+        .student-info {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+        .section {
+            margin-bottom: 30px;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .section-title {
+            font-weight: bold;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+            color: #333;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+        .question {
+            margin-bottom: 15px;
+        }
+        .word-bank {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 5px;
+            margin-bottom: 15px;
+            padding: 10px;
+            background-color: #f0f0f0;
+            border-radius: 5px;
+        }
+        .word-bank span {
+            padding: 5px;
+            text-align: center;
+            border: 1px solid #ccc;
+            background-color: white;
+        }
+        input[type="text"] {
+            border: none;
+            border-bottom: 1px solid #333;
+            width: 100px;
+            margin: 0 5px;
+            text-align: center;
+        }
+        .table-container {
+            overflow-x: auto;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 15px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        .submit-btn {
+            display: block;
+            margin: 30px auto;
+            padding: 10px 20px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .submit-btn:hover {
+            background-color: #45a049;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 0.9em;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>小學三年級下學期<br>中文科模擬卷1</h1>
+    </div>
+    
+    <div class="student-info">
+        <div>姓名：<input type="text" id="student-name"></div>
+        <div>分數：<input type="text" id="score" disabled>/100</div>
+        <div>日期：<input type="text" id="date"></div>
+        <div>時限：<input type="text" id="time-limit">分鐘</div>
+    </div>
+    
+    <div class="section">
+        <div class="section-title">(1) 選詞填充：選出適當詞語並填在橫線上。(20分，每題2分。)</div>
+        <div class="word-bank">
+            <span>離家</span><span>繼續</span><span>稱為</span><span>望梅止渴</span><span>進取</span><span>奮鬥</span>
+            <span>離開</span><span>繁華</span><span>名貴</span><span>頓時</span><span>難關</span><span>等待</span>
+        </div>
+        <div class="question">
+            <p>1. 畢業禮上，校長勉勵同學們升中後<input type="text">努力學習。</p>
+            <p>2. 那個少年因學習問題與父母爭吵，最後<input type="text">出走。</p>
+            <p>3. 又大又豪華的家居往往會被人<input type="text">「豪宅」。</p>
+            <p>4. 祖父在創業之路上披荊斬棘，克服重重<input type="text">。</p>
+            <p>5. 我在公園玩得十分高興，最後依依不捨地<input type="text">。</p>
+            <p>6. 昔日的<input type="text">都市，經歷戰火洗禮後已變成廢墟。</p>
+            <p>7. 雖然看不到動畫，但看看預告影片也可以<input type="text">吧！</p>
+            <p>8. 古時候，紗絹是<input type="text">的布料。</p>
+            <p>9. 現在的年輕人沉迷手機遊戲，玩物喪志，不思<input type="text">。</p>
+            <p>10. 警員突然出現，賊人<input type="text">手足無措，迅即被捕。</p>
+        </div>
+    </div>
+    
+    <div class="section">
+        <div class="section-title">(2) 量詞填充：選出適當量詞並填在橫線上。(5分，每個答案1分。)</div>
+        <div class="word-bank">
+            <span>群</span><span>節</span><span>座</span><span>個</span><span>頭</span><span>塊</span>
+            <span>朵</span><span>束</span><span>匹</span><span>瓶</span><span>次</span><span>所</span>
+        </div>
+        <div class="question">
+            <p>1. 陳老師今天只要上一<input type="text">課，十分輕鬆。</p>
+            <p>2. 桌上放了半<input type="text">牛奶，不知是誰剩下的。</p>
+            <p>3. 媽媽買了一<input type="text">生日蛋糕，並把它切成八<input type="text">。</p>
+            <p>4. 一<input type="text">牛在草地上吃草，牠們有些是白色的，有些是黑色的。</p>
+        </div>
+    </div>
+    
+    <div class="section">
+        <div class="section-title">(3) 修辭辨析：細心閱讀下列句子，選出適當的修辭法填在括號內。(6分，每題1分。)</div>
+        <div class="word-bank">
+            <span>反問</span><span>排比</span><span>擬人</span><span>比喻</span>
+        </div>
+        <div class="question">
+            <p>1. 一陣風吹過，草原上的小草都彎了腰。 1. ( <input type="text"> )</p>
+            <p>2. 全班同學都知道了這件事，你怎會不知道呢？ 2. ( <input type="text"> )</p>
+            <p>3. 放大鏡把所有東西都放大了，長的更長，高的更高，闊的更闊。 3. ( <input type="text"> )</p>
+            <p>4. 從高空俯視，公路上的汽車就像螞蟻一樣細小。 4. ( <input type="text"> )</p>
+            <p>5. 方格紙就像儲物櫃，每格可存放一個中文字。 5. ( <input type="text"> )</p>
+            <p>6. 升降機關上大門，拒絕人們進入。 6. ( <input type="text"> )</p>
+        </div>
+    </div>
+    
+    <div class="section">
+        <div class="section-title">(4) 排句成段：把下列句子排列成段，並把數字順序寫在方格內。(6分，每題3分，全對才給分。)</div>
+        <div class="question">
+            <p>第一題</p>
+            <div class="table-container">
+                <table>
+                    <tr><td><input type="text" size="1"></td><td>花貓跟黑貓是好朋友。</td></tr>
+                    <tr><td><input type="text" size="1"></td><td>白貓只喜歡花貓，不喜歡黑貓，</td></tr>
+                    <tr><td><input type="text" size="1"></td><td>有一天，主人買了一隻白貓回家，</td></tr>
+                    <tr><td><input type="text" size="1"></td><td>結果，黑貓很討厭白貓。</td></tr>
+                </table>
+            </div>
+            
+            <p>第二題</p>
+            <div class="table-container">
+                <table>
+                    <tr><td><input type="text" size="1"></td><td>佩戴安全帶後，我從窗外見到目的地，</td></tr>
+                    <tr><td><input type="text" size="1"></td><td>服務員提醒大家返回座位，</td></tr>
+                    <tr><td><input type="text" size="1"></td><td>我的旅程正式開始了！</td></tr>
+                    <tr><td><input type="text" size="1"></td><td>並佩戴安全帶。</td></tr>
+                    <tr><td><input type="text" size="1"></td><td>飛機快要降落了，</td></tr>
+                </table>
+            </div>
+        </div>
+    </div>
+    
+    <div class="section">
+        <div class="section-title">(5) 重組句子(9分，每題3分。)</div>
+        <div class="question">
+            <p>1. 沒有／了。／大樓／如果／默默地／這座／工人們／建不成／工作／就／，</p>
+            <textarea rows="2" style="width: 100%;"></textarea>
+            
+            <p>2. 創造出／想像力／設備／食物的／科學家／各種／先進／發揮／儲存／，／。</p>
+            <textarea rows="2" style="width: 100%;"></textarea>
+            
+            <p>3. 外形／節省／這款／汽車／可以／效能／普通的／具有／特殊的／能源／，／。</p>
+            <textarea rows="2" style="width: 100%;"></textarea>
+        </div>
+    </div>
+    
+    <div class="section">
+        <div class="section-title">(6) 標點符號：在括號及適當位置加上標點符號。(10分，每個答案1分。)</div>
+        <div class="question">
+            <p>1. 我的同學袁思行問( <input type="text" size="1"> ) ( <input type="text" size="1"> )公園的花很美啊( <input type="text" size="1"> )我們可以採摘嗎( <input type="text" size="1"> ) ( <input type="text" size="1"> )</p>
+            <p>2. 媽媽買了一本( <input type="text" size="1"> )金華大字典( <input type="text" size="1"> )給我( <input type="text" size="1"> )並要我每天查一個生字( <input type="text" size="1"> )</p>
+        </div>
+    </div>
+    
+    <div class="section">
+        <div class="section-title">(7) 改寫句子：找出合理的因果關係，然後用「因為……所以」改寫句子。(6分，每題3分。)</div>
+        <div class="question">
+            <p>例 原句：已經運動了一小時。我覺得越來越疲累。<br>
+               改寫：因為已經運動了一小時，所以我覺得越來越疲累。</p>
+            <p>1. 原句：我沒有帶課本上課。被老師責罰。<br>
+               改寫：<textarea rows="2" style="width: 100%;"></textarea></p>
+            <p>2. 原句：十分肥胖。弟弟經常吃零食。<br>
+               改寫：<textarea rows="2" style="width: 100%;"></textarea></p>
+        </div>
+    </div>
+    
+    <div class="section">
+        <div class="section-title">(8) 擴張句子：按照括號內的指示擴張句子。（4分，每題2分。）</div>
+        <div class="question">
+            <p>1. 弟弟把玩具扔在地上。（無理取鬧的  氣沖沖地）<br>
+               <textarea rows="2" style="width: 100%;"></textarea></p>
+            <p>2. 小鬧鐘每天報時。（怎樣報時？報時的目的是甚麼？）<br>
+               <textarea rows="2" style="width: 100%;"></textarea></p>
+        </div>
+    </div>
+    
+    <div class="section">
+        <div class="section-title">(9) 續寫句子（4分，每題2分。）</div>
+        <div class="question">
+            <p>1. 放假時，爸爸即使在家，也<input type="text" style="width: 200px;"></p>
+            <p>2. 只要油缸裏還有汽油，<input type="text" style="width: 150px;">就<input type="text" style="width: 150px;"></p>
+        </div>
+    </div>
+    
+    <div class="section">
+        <div class="section-title">(10) 閱讀理解：第一篇(16分)</div>
+        <div class="reading-passage">
+            <p>家琪近來因為患了一場大病，聽力受到影響，自此要配戴助聽器協助聆聽。老師把她換到了第一排座位，同學們跟她說話也拔高了嗓音。雖然大家都照顧並鼓勵她，但是家琪依然很難過，很自卑，覺得自己將來不會有成就。她整天悶悶不樂，爸爸媽媽都很擔心她。</p>
+            <p>音樂科的陳老師知道她的情況後，放學後主動找家琪，把她帶進了音樂室。陳老師讓家琪坐在鋼琴旁，然後給她彈奏貝多芬的名曲《第九交響曲》的樂章。陳老師投入地演奏，嘹亮的琴聲感染了家琪。一段樂曲演奏之後，陳老師溫柔地問她：「好聽嗎？」家琪點點頭。</p>
+            <p>陳老師接着說：「這是著名音樂家貝多芬譜寫的曲子《第九交響曲》。你知道一個有聽力障礙的人也能譜曲嗎？一個失聰的人也能創作出舉世聞名的交響曲嗎？這首曲子就是貝多芬在喪失聽力後創作而成的。」</p>
+            <p>家琪聽得很驚訝，她懷疑自己聽錯了，追問說：「貝多芬也聽不見嗎？聽不見也能作曲嗎？」陳老師答道：「是的，貝多芬八歲開始登台演出，十一歲就開始譜曲。他二十六歲開始有聽力問題，晚年甚至全聾。這樣一個聽力殘缺的人，在努力奮鬥下，終於成為了偉大的音樂家。他創作了大量充滿時代氣息的優秀作品，例如：交響曲《英雄》、《命運》、《月光》等。」</p>
+            <p>陳老師激動地說着，每一個字家琪都聽進心裏。她似乎明白老師對她用心良苦，笑着對她說：「陳老師，我也要像貝多芬那樣，雖然耳朵不好使了，也要成為一個有用的人。」</p>
+        </div>
+        
+        <div class="question">
+            <p>從文中找出適當的詞語，填在下列句子的橫線上，使句子的意思完整。</p>
+            <p>1. 我問媽媽：「這首古典音樂是誰<input type="text">的？真動聽啊！」（2分）</p>
+            <p>2. 李雲迪是我國一位<input type="text">的音樂家，曾經勇奪多個國際音樂比賽獎項。（2分）</p>
+            
+            <p>選擇題：把正確答案前的圓圈塗黑塗滿。</p>
+            <p>3. 家琪自卑的原因是(2分)</p>
+            <div>
+                <input type="radio" name="q3" id="q3a"> <label for="q3a">A.她經常患病。</label><br>
+                <input type="radio" name="q3" id="q3b"> <label for="q3b">B.她長得醜陋。</label><br>
+                <input type="radio" name="q3" id="q3c"> <label for="q3c">C.她聽力衰退。</label><br>
+                <input type="radio" name="q3" id="q3d"> <label for="q3d">D.她肢體殘障。</label>
+            </div>
+            
+            <p>4. 貝多芬是一位偉大的(2分)</p>
+            <div>
+                <input type="radio" name="q4" id="q4a"> <label for="q4a">A.歌唱家。</label><br>
+                <input type="radio" name="q4" id="q4b"> <label for="q4b">B.音樂家。</label><br>
+                <input type="radio" name="q4" id="q4c"> <label for="q4c">C.填詞家。</label><br>
+                <input type="radio" name="q4" id="q4d"> <label for="q4d">D.指揮家。</label>
+            </div>
+            
+            <p>5. 老師沒有提及下列哪一首名曲？(2分)</p>
+            <div>
+                <input type="radio" name="q5" id="q5a"> <label for="q5a">A.《月光》</label><br>
+                <input type="radio" name="q5" id="q5b"> <label for="q5b">B.《英雄》</label><br>
+                <input type="radio" name="q5" id="q5c"> <label for="q5c">C.《命運》</label><br>
+                <input type="radio" name="q5" id="q5d"> <label for="q5d">D.《第八交響曲》</label>
+            </div>
+            
+            <p>6. 陳老師給家琪介紹貝多芬的目的是(2分)</p>
+            <div>
+                <input type="radio" name="q6" id="q6a"> <label for="q6a">A.鼓勵她成為音樂家。</label><br>
+                <input type="radio" name="q6" id="q6b"> <label for="q6b">B.告訴她聽力殘缺的人也可爭取成就。</label><br>
+                <input type="radio" name="q6" id="q6c"> <label for="q6c">C.請她不要害怕耳聾。</label><br>
+                <input type="radio" name="q6" id="q6d"> <label for="q6d">D.藉着音樂安慰她。</label>
+            </div>
+            
+            <p>問答題</p>
+            <p>7. 家琪聽了陳老師的話，明白了即使<input type="text">，也要<input type="text">。(2分)</p>
+            
+            <p>排序題</p>
+            <p>8. 根據文章內容，按事情發生的先後次序排列下列各項。(2分)</p>
+            <p>（請把英文字母填在方格內）</p>
+            <p>A.家琪很自卑，常常悶悶不樂。</p>
+            <p>B.家琪聽力受損，要配戴助聽器。</p>
+            <p>C.陳老師給家琪講貝多芬的故事鼓勵她。</p>
+            <p>D.老師和同學經常照顧和鼓勵家琪。</p>
+            <p><input type="text" size="1"> → <input type="text" size="1"> → <input type="text" size="1"> → <input type="text" size="1"></p>
+        </div>
+    </div>
+    
+    <div class="section">
+        <div class="section-title">閱讀理解：第二篇(14分)</div>
+        <div class="reading-passage">
+            <p>星期一傍晚，媽媽在廚房裏熬湯，忽然傳來小弟弟的哭聲。媽媽顧不上鍋裏的湯，連忙趕到臥室看個究竟。這時我正在客廳裏做功課，聽見煮沸了的湯撲哧撲哧冒出來的聲音，便急忙跑進廚房，發現溢出來的湯已經把煤氣爐的火焰熄滅了。我好害怕，煤氣快要泄漏啦！我們會煤氣中毒嗎？煤氣爐會不會突然爆炸呢？可是，我不會關煤氣，這下怎麼辦啊？我越想越害怕，急忙大喊起來：「媽媽！快來啊！火滅了，我們要煤氣中毒啦！」</p>
+            <p>媽媽剛給弟弟換好紙尿片，又馬不停蹄地跑回廚房，看看爐灶，立即把煤氣開關關掉，然後轉身對我說：「別緊張！我們的煤氣爐是不會泄漏煤氣的，因為它有自動熄火斷氣裝置。」驚魂未定的我重新打量了煤氣爐。媽媽接着說：「有了這種裝置，溢出來的湯、濺進去的水，或者強風把火熄滅後，煤氣會自然被切斷，不會再有氣體跑出來，當然就不會釀成危險了。」</p>
+            <p>媽媽說完，再次開動煤氣爐，頓時火焰熊熊，冷卻了的湯，不一會兒又沸騰起來了。我看着自家的煤氣爐，覺得它不僅能讓媽媽做出美味的菜餚，還能保證全家安全，它太了不起了。</p>
+        </div>
+        
+        <div class="question">
+            <p>從文中找出適當的詞語，填在下列句子的橫線上，使句子的意思完整。</p>
+            <p>1. 我校的課室都安裝了自動灑水<input type="text">，可以有效預防火警發生。(2分)</p>
+            <p>2. 水<input type="text">後容易溢出，所以燒水時要有人看守。(2分)</p>
+            
+            <p>選擇題：把正確答案前的圓圈塗黑塗滿。</p>
+            <p>3. 「我」發現湯溢出來了，立即(2分)</p>
+            <div>
+                <input type="radio" name="q7" id="q7a"> <label for="q7a">A. 把煤氣開關關掉。</label><br>
+                <input type="radio" name="q7" id="q7b"> <label for="q7b">B. 大聲哭泣起來。</label><br>
+                <input type="radio" name="q7" id="q7c"> <label for="q7c">C. 打電話報警。</label><br>
+                <input type="radio" name="q7" id="q7d"> <label for="q7d">D. 大聲喊媽媽。</label>
+            </div>
+            
+            <p>4. 煤氣爐的自動熄火斷氣裝置的作用是(2分)</p>
+            <div>
+                <input type="radio" name="q8" id="q8a"> <label for="q8a">A. 湯煮沸後，煤氣爐會自動感應熄火。</label><br>
+                <input type="radio" name="q8" id="q8b"> <label for="q8b">B. 煤氣爐意外熄火後，會自動切斷煤氣。</label><br>
+                <input type="radio" name="q8" id="q8c"> <label for="q8c">C. 煤氣爐意外熄火後，會發出警報。</label><br>
+                <input type="radio" name="q8" id="q8d"> <label for="q8d">D. 煤氣爐斷氣後，會自動關上煤氣開關。</label>
+            </div>
+            
+            <p>5. 第二段主要是(2分)</p>
+            <div>
+                <input type="radio" name="q9" id="q9a"> <label for="q9a">A. 描述「我」大驚小怪。</label><br>
+                <input type="radio" name="q9" id="q9b"> <label for="q9b">B. 交代煤氣爐沒有發生意外。</label><br>
+                <input type="radio" name="q9" id="q9c"> <label for="q9c">C. 記述媽媽跟「我」解釋煤氣爐的安全裝置。</label><br>
+                <input type="radio" name="q9" id="q9d"> <label for="q9d">D. 說明操作煤氣爐的正確方法。</label>
+            </div>
+            
+            <p>問答題</p>
+            <p>6. 「我」覺得煤氣爐了不起的主要原因是<input type="text">。(2分)</p>
+            
+            <p>排序題</p>
+            <p>7. 根據文章內容，按事情發生的先後次序排列下列各項。(2分)</p>
+            <p>（請把英文字母填在方格內）</p>
+            <p>A. 媽媽說煤氣爐設有熄火斷氣裝置</p>
+            <p>B. 「我」發現鍋裏的湯煮沸了，湯溢了出來</p>
+            <p>C. 小弟弟哭了，媽媽趕去查看</p>
+            <p>D. 媽媽把冷卻了的湯加熱</p>
+            <p><input type="text" size="1"> → <input type="text" size="1"> → <input type="text" size="1"> → <input type="text" size="1"></p>
+        </div>
+    </div>
+    
+    <button class="submit-btn">提交試卷</button>
+    
+    <div class="footer">
+        <p>樂由式自在學習網 happyfree.hk</p>
+    </div>
+    
+    <script>
+        // 设置今天的日期
+        document.getElementById('date').value = new Date().toLocaleDateString('zh-Hant');
+        
+        // 提交按钮事件
+        document.querySelector('.submit-btn').addEventListener('click', function() {
+            alert('試卷已提交！請等待老師批改。');
+        });
+    </script>
+</body>
+</html>
